@@ -8,7 +8,7 @@ Trudgill, M., W. Gray, F. Pavia, H. Kobayashi, M. Adloff, J. Rae, P. Richard, M.
 
 Sherriff-Tadano, S., M. Klockmann, M., M.-L. Kapsch, B. Liu, H. Kobayashi, R. Ivanovic, A. Abe-Ouchi, M. Kageyama, U. Mikolajewicz, M. Prange, U. Merkel, X. Shi, G. Lohmann, J. Zhu, L. Menviel, and E. Galbraith (2026, In press): Stronger Southern Ocean cooling and weaker North Atlantic wind stress required for a shallow glacial AMOC in coupled climate models, Geophysical Research Letters.
 
-Iwasaki, S., K. Kimoto, L. Lembke-Jene, I. M. Venancio, T. Irino, H. Kobayashi, and F. Lamy  (2026, In press): Two-Layered structure of the South Pacific carbon reservoir and Pacific--Atlantic deep-water redistribution during glacial CO2 drawdowns, Nature Communications.
+Iwasaki, S., K. Kimoto, L. Lembke-Jene, I. M. Venancio, T. Irino, H. Kobayashi, and F. Lamy  (2026): Two-Layered structure of the South Pacific carbon reservoir and Pacific--Atlantic deep-water redistribution during glacial CO2 drawdowns, Nature Communications, 17, 11923. https://doi.org/10.1038/s41467-026-79497-3
 
 Kobayashi, H., T. Yokohata, A. Yamamoto, T. Hajima, H. Tatebe, A. Oka, and K. B. Rodgers (2026): Multi-centennial ocean biogeochemical responses to extended Shared Socioeconomic Pathways, Biogeosciences, 23, 7807–7847. https://doi.org/10.5194/bg-23-7807-2026
 
@@ -111,6 +111,10 @@ Kobayashi, H., and A. Oka, Role of Southern Ocean stratification in glacial atmo
 Kobayashi, H., and A. Oka, Role of Southern Ocean stratification in glacial atmospheric CO2 reduction, Dec 16, 2014, San Francisco, 2014 AGU Fall Meeting, poster.
 
 ## 国内学会
+
+小林 英貴、河川由来の炭素・栄養塩・アルカリ度が海洋炭素循環および大気–海洋間の二酸化炭素交換に及ぼす影響、2026年11月28日、柏、2026 年度海洋生態系モデリングシンポジウム、口頭．
+
+小林 英貴、室林 日和、サンゴ礁モデル iCORAL を用いた海洋環境の変化に対するサンゴ礁の応答の評価、2026年11月08日、喜界、日本サンゴ礁学会 29 回大会、ポスター．
 
 小林 英貴、河川由来の炭素・栄養塩・アルカリ度が海洋炭素循環および大気–海洋間の二酸化炭素交換に及ぼす影響、2026年09月08日、品川、日本海洋学会 2026 年度秋季大会、口頭．
 
