@@ -1860,7 +1860,7 @@
         [/(Southern Ocean)/i, "Southern Ocean"],
         [/(carbon isotope|isotope)/i, "Carbon Isotopes"],
         [/(sediment|carbonate compensation)/i, "Sediment Processes"],
-        [/(<sup>231</sup>Pa|<sup>230</sup>Th|tracer)/i, "Chemical Tracers"],
+        [/((?:<sup>)?231(?:<\/sup>)?Pa|(?:<sup>)?230(?:<\/sup>)?Th|tracer)/i, "Chemical Tracers"],
         [/(biogeochem)/i, "Ocean Biogeochemistry"]
     ];
     document.querySelectorAll(".publication-item").forEach((item) => {
